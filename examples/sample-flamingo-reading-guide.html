@@ -11,8 +11,29 @@
 details{border-top:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-size:.62rem}
 /* print polish */
 @media print{body{background:#fff}.sheet{padding:0}.orig{display:none}}
+/* theme toggle: default light, checked = dark, CSS only */
+.theme-toggle{position:fixed;top:1rem;right:1rem;width:3.6rem;height:2rem;margin:0;opacity:0;cursor:pointer;z-index:3}
+.theme-btn{position:fixed;top:1rem;right:1rem;width:3.6rem;height:2rem;border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:var(--sh);display:flex;align-items:center;justify-content:center;font:.62rem var(--mono);color:var(--mut);pointer-events:none;z-index:2}
+.theme-btn::after{content:"Light"}
+.theme-toggle:focus-visible+.theme-btn{outline:2px solid var(--ac);outline-offset:2px}
+:root:has(.theme-toggle:checked){--ink:#ece9e3;--mut:#a8a29a;--line:#33312e;--hl:#6b4e16;--ac:#a79bf7;color-scheme:dark}
+body:has(.theme-toggle:checked){background:#121110}
+body:has(.theme-toggle:checked) .page{background:#1c1b1a;border:1px solid var(--line)}
+body:has(.theme-toggle:checked) .theme-btn{background:#1c1b1a}
+body:has(.theme-toggle:checked) .theme-btn::after{content:"Dark"}
+body:has(.theme-toggle:checked) .kg .me{background:#292640}
+body:has(.theme-toggle:checked) .flow{--ax:#9a958d}
+body:has(.theme-toggle:checked) pre{background:#262523}
+body:has(.theme-toggle:checked) .tl li:before{background:#1c1b1a}
+body:has(.theme-toggle:checked) .bar i{background:linear-gradient(90deg,var(--ac) var(--v),#333330 0)}
+@supports not selector(:has(*)){.theme-toggle,.theme-btn{display:none}}
+@media(max-width:640px){.theme-toggle,.theme-btn{top:.6rem;right:.6rem}}
+@media print{.theme-toggle,.theme-btn{display:none}}
 </style></head>
-<body><div class="page">
+<body>
+<input class="theme-toggle" type="checkbox" id="theme-toggle" aria-label="Toggle dark mode">
+<label class="theme-btn" for="theme-toggle" title="Toggle dark mode"></label>
+<div class="page">
 
 <nav class="toc" aria-label="Reference topics">
   <b>Flamingo</b>

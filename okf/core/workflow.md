@@ -62,7 +62,7 @@ stale_after: 2027-04-08T00:00:00Z
 
 # Self-check (6 lines)
 
-- Valid HTML5, `lang`, meta viewport, `<title>`; white background with high contrast; reads correctly at 375 px and prints cleanly.
+- Valid HTML5, `lang`, meta viewport, `<title>`; light background by default with high contrast in both themes (dark via the top-right theme toggle, hidden in print); reads correctly at 375 px and prints cleanly.
 - Every non-obvious claim has a `[Section]` source tag that resolves to a References entry; every entry is cited once; no invented URL, DOI, author, or quote.
 - Each term defined at first use; each concept has a worked trace with real values, an exact cost or number, and one failure case.
 - Prose passes the self-check in [writing rules](/core/writing-rules.md): no em dashes, no banned words, no "X is not Y, it is Z", no closing aphorisms, headings that name content.
@@ -81,6 +81,6 @@ After finishing, do **not** print token statistics or a run report. Stay inside 
 
 # Rules that never bend
 
-* One file. White theme. No fabricated sources.
+* One file. Light by default, with the CSS-only dark toggle at the top right. No fabricated sources.
 * Prose is literal, specific, and sourced, per [writing rules](/core/writing-rules.md).
 * If the question is unsafe or illegal to answer in detail, say so in the page and explain the safe, general version.
